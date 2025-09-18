@@ -33,8 +33,8 @@ Vibe is an innovative web-based drum kit that allows users to play drum sounds u
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/yourusername/vibe.git
-   cd vibe/try-5
+   git clone https://github.com/wesbos/finger-drums.git
+   cd finger-drums
    ```
 
 2. Install dependencies:
